@@ -38,7 +38,6 @@ cache/
 # Data files (if they contain sensitive information)
 data/raw/
 data/processed/
-*.csv
 *.xlsx
 *.json
 *.xml
